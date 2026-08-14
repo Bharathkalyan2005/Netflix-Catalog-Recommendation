@@ -1,0 +1,14 @@
+field,raw_missing_count,raw_missing_pct,action,clean_missing_count
+__ROWS__,7787,,Removed 0 exact duplicates and 0 duplicate IDs,7787
+show_id,0,0.0,Validated as unique ID; duplicate IDs removed if present,0
+type,0,0.0,Trimmed and standardized to Movie / TV Show,0
+title,0,0.0,Trimmed and collapsed whitespace,0
+director,2389,30.68,Missing retained honestly as 'Unknown'; missingness flag added,0
+cast,718,9.22,Missing retained honestly as 'Unknown'; missingness flag added,0
+country,507,6.51,Missing retained honestly as 'Unknown'; multi-value bridge created,0
+date_added,10,0.13,Parsed to a true date; unparseable/missing values remain blank,10
+release_year,0,0.0,Converted to integer; release decade derived,0
+rating,7,0.09,Missing retained honestly as 'Unknown',0
+duration,0,0.0,"Parsed into duration value/unit, movie minutes, or TV seasons",0
+listed_in,0,0.0,Renamed genres; trimmed; genre bridge and primary genre created,0
+description,0,0.0,Trimmed and collapsed whitespace; retained for recommendation,0

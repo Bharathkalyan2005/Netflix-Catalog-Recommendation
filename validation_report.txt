@@ -1,0 +1,12 @@
+test_bridge_integrity (test_project.TestNetflixProject.test_bridge_integrity) ... ok
+test_dashboard_is_self_contained (test_project.TestNetflixProject.test_dashboard_is_self_contained) ... ok
+test_duration_units (test_project.TestNetflixProject.test_duration_units) ... ok
+test_excel_deliverable (test_project.TestNetflixProject.test_excel_deliverable) ... ok
+test_expected_kpis (test_project.TestNetflixProject.test_expected_kpis) ... ok
+test_recommendations (test_project.TestNetflixProject.test_recommendations) ... ok
+test_source_and_clean_grain (test_project.TestNetflixProject.test_source_and_clean_grain) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 5.151s
+
+OK

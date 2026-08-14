@@ -1,0 +1,13 @@
+metric,value,interpretation
+Total titles,7787,Distinct catalog records
+Movies,5377,69.1% of catalog
+TV shows,2410,30.9% of catalog
+Average movie duration (min),99.3,Movies only
+Median TV seasons,1.0,TV shows only
+Countries represented,117,Multi-country titles counted in each country
+Genres represented,42,Multi-genre titles counted in each genre
+Peak year added,2019,2153 titles
+Top genre,International Movies,2437 titles
+Top country,United States,3297 titles
+Most common rating,TV-MA,2863 titles
+Date coverage,2008-01-01 to 2021-01-16,Based on non-missing date_added

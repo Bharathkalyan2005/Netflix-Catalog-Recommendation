@@ -1,0 +1,20 @@
+{
+  "raw_rows": 7787,
+  "clean_rows": 7787,
+  "raw_columns": 12,
+  "clean_columns": 29,
+  "recommendation_rows": 38935,
+  "date_added_min": "2008-01-01",
+  "date_added_max": "2021-01-16",
+  "generated_files": [
+    "data/netflix_titles_clean.csv",
+    "powerbi/fact_titles.csv",
+    "powerbi/dim_date.csv",
+    "powerbi/dim_genre.csv",
+    "powerbi/bridge_title_genre.csv",
+    "powerbi/dim_country.csv",
+    "powerbi/bridge_title_country.csv",
+    "outputs/recommendations_top5.csv",
+    "outputs/netflix_analytics_workbook.xlsx"
+  ]
+}
